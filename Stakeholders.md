@@ -1,1 +1,2 @@
-g
+|Identificador|Nombre stakeholder|Descripción|
+|--------------|---------------|---------------|
